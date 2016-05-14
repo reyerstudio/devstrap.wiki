@@ -1,4 +1,4 @@
-# Install **devstrap**
+# Install **devstrap** environment
 ## Prerequisites
 To deploy **devstrap**, following prerequisites are required.
 - Windows
