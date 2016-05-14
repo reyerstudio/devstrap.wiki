@@ -1,5 +1,3 @@
-Devstrap - Bootstrapping development environment on Windows, Linux and OSX
-
 # Install **devstrap**
 ## Prerequisites
 To deploy **devstrap**, following prerequisites are required.
