@@ -1,4 +1,4 @@
-## Install Dart on on Windows, Linux and OSX
+## Install Dart on Windows, Linux and OSX
 * [[Install devstrap]].
 *  Install Dart SDK, Dartium and Content-Shell
 ```
