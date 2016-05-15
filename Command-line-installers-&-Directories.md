@@ -1,4 +1,4 @@
-## Directories & Commands
+## Command-line installers & Directories
 
 ### Command-line installers
 On Windows, devstrap uses [Scoop](http://www.scoop.sh) as command-line installer.
