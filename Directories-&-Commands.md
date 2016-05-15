@@ -1,4 +1,4 @@
-## Paths & Commands
+## Directories & Commands
 
 ### Command-line installers
 On Windows, devstrap uses [Scoop](http://www.scoop.sh) as command-line installer.
@@ -15,7 +15,8 @@ $ ra profile [<value>]
 If value is given, it will overload default value of ``DEVSTRAP_NAME`` environment variable.
 If not, default value ``devstrap`` will be used.
 
-As a result of profile setup, following update will be done.
+As a result of the profile setup, following update will be done.
+
 On Windows, devstrap updates ``DEVSTRAP_NAME`` environment variable if value is given. 
 
 On Linux and OSX, devstrap updates following files
@@ -39,9 +40,11 @@ case "$(uname -s)" in
 esac
 # </ra>
 
-### Paths and shims/links
+### Installer directories and shims/links
 On Windows, Scoop installs software into ``~\AppData\Local\scoop`` directory. Command line shims are installed into ``~\AppData\Local\scoop\shims`` directory.
 
 On Linux, Linuxbrew installs softwares into ``~/.linuxbrew/Cellar`` directory. Command line links are installed into ``~/.linuxbrew/bin``.
 
 On OSX, Homebrew installs softwares into ``/usr/local/Cellar`` directory. Command line links are installed into ``/usr/local/bin``.
+
+### Profile directories
