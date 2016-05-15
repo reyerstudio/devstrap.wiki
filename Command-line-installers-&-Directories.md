@@ -17,7 +17,10 @@ If not, default value ``devstrap`` will be used.
 
 As a result of the profile setup, following update will be done.
 
-On Windows, devstrap updates ``DEVSTRAP_NAME`` environment variable if value is given.
+On Windows, devstrap updates profile file.
+``` powershell
+try { `$null = ra init } catch { }
+```
 
 On Linux and OSX, devstrap updates following files
 * ``$HOME/.bashrc``
