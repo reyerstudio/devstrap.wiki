@@ -53,11 +53,11 @@ On OSX, Homebrew installs softwares into ``/usr/local/Cellar`` directory. Comman
 
 ### Devstrap directories
 Devstrap creates following directories:
-* ``~/.devstrap`` for profile settings
-  * ``~/.devstrap/ra`` for Rapid Administration settings
-    * ``~/.devstrap/ra/libexec`` for plugins of strapped software
-    * ``~/.devstrap/ra/profile.d`` for profile scripts of strapped software
-  * ``~/.devstrap/ssh`` for SSH settings
-    * ``~/.devstrap/ssh/config.d`` for config part files
-    * ``~/.devstrap/ssh/known_hosts.d`` for known_hosts part files
+* ``~\AppData\Local\devstrap`` or ``~/.devstrap`` for profile settings
+  * ``./ra`` for Rapid Administration settings
+    * ``./ra/libexec`` for plugins of strapped software
+    * ``./ra/profile.d`` for profile scripts of strapped software
+  * ``./ssh`` for SSH settings
+    * ``./ssh/config.d`` for config part files
+    * ``./ssh/known_hosts.d`` for known_hosts part files
 * ``~/devstrap`` for putting companion directories of strapped softwares
