@@ -5,5 +5,5 @@
 * [[Install Dart]]
 
 ### Concepts
-* [[Paths & Commands]]
+* [[Directories & Commands]]
 * [[How to build a strap file]]
