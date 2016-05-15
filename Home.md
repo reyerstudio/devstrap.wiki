@@ -1,1 +1,5 @@
-Welcome to the devstrap wiki!
+## Devstrap
+
+### Install
+* [[Install Devstrap]]
+* [[Install Dart]]
