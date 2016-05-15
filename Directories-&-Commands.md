@@ -17,7 +17,7 @@ If not, default value ``devstrap`` will be used.
 
 As a result of the profile setup, following update will be done.
 
-On Windows, devstrap updates ``DEVSTRAP_NAME`` environment variable if value is given. 
+On Windows, devstrap updates ``DEVSTRAP_NAME`` environment variable if value is given.
 
 On Linux and OSX, devstrap updates following files
 * ``$HOME/.bashrc``
@@ -39,6 +39,7 @@ case "$(uname -s)" in
   ;;
 esac
 # </ra>
+```
 
 ### Installer directories and shims/links
 On Windows, Scoop installs software into ``~\AppData\Local\scoop`` directory. Command line shims are installed into ``~\AppData\Local\scoop\shims`` directory.
@@ -47,4 +48,13 @@ On Linux, Linuxbrew installs softwares into ``~/.linuxbrew/Cellar`` directory. C
 
 On OSX, Homebrew installs softwares into ``/usr/local/Cellar`` directory. Command line links are installed into ``/usr/local/bin``.
 
-### Profile directories
+### Devstrap directories
+Devstrap creates following directories:
+* ``~/.devstrap`` for profile settings
+  * ``~/.devstrap/ra`` for Rapid Administration settings
+    * ``~/.devstrap/ra/libexec`` for plugins of strapped software
+    * ``~/.devstrap/ra/profile.d`` for profile scripts of strapped software
+  * ``~/.devstrap/ssh`` for SSH settings
+    * ``~/.devstrap/ssh/config.d`` for config part files
+    * ``~/.devstrap/ssh/known_hosts.d`` for known_hosts part files
+* ``~/devstrap`` for putting companion directories of strapped softwares
