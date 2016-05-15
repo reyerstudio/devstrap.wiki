@@ -23,3 +23,6 @@ Installation consists on deploying the core environment for supporting **ra** co
   - Open a terminal and launch
 
 ```$ bash <(curl -sL 'https://raw.githubusercontent.com/reyerstudio/devstrap/master/straps/unix/core.sh')```
+
+## Setup Devstrap on your profile
+```$ ra profile```
